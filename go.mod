@@ -6,7 +6,7 @@ require (
 	charm.land/bubbles/v2 v2.2.2
 	charm.land/bubbletea/v2 v2.2.0
 	charm.land/lipgloss/v2 v2.1.1
-	github.com/chromedp/chromedp v0.24.3
+	github.com/chromedp/chromedp v0.24.6
 	modernc.org/sqlite v1.64.0
 )
 
